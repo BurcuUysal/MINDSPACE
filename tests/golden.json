@@ -1,0 +1,42 @@
+[
+  {
+    "intent": "Bir not alanı oluştur, toplantı fikirlerimi yazacağım",
+    "expectedType": "note"
+  },
+  {
+    "intent": "Yapılacaklar listesi ekle",
+    "expectedType": "todo"
+  },
+  {
+    "intent": "2027-01-15 tarihindeki sınavıma geri sayım oluştur",
+    "expectedType": "countdown"
+  },
+  {
+    "intent": "https://example.com bağlantısını kaydet",
+    "expectedType": "link"
+  },
+  {
+    "intent": "İstanbul saatini göster",
+    "expectedType": "clock"
+  },
+  {
+    "intent": "Hedef ilerlememi takip edeceğim bir kutu oluştur",
+    "expectedType": "progress"
+  },
+  {
+    "intent": "Aylık bütçemi ve harcamalarımı takip et",
+    "expectedType": "budget"
+  },
+  {
+    "intent": "Günlük düşüncelerimi yazacağım not defteri oluştur",
+    "expectedType": "note"
+  },
+  {
+    "intent": "Alışveriş listesi hazırla",
+    "expectedType": "todo"
+  },
+  {
+    "intent": "Proje teslim tarihime geri sayım ekle: 2027-02-01",
+    "expectedType": "countdown"
+  }
+]
